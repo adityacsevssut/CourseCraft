@@ -283,7 +283,7 @@ const AboutUsPage = () => {
         </div>
       </section>
 
-      <style jsx>{aboutUsAnimations}</style>
+      <style>{aboutUsAnimations}</style>
     </div>
   );
 };

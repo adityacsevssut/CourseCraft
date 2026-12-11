@@ -18,8 +18,7 @@ import {
 } from "lucide-react";
 import { useUser, useAuth } from "@clerk/clerk-react";
 import { courseDetailStyles } from "../../assets/dummyStyles";
-
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com"; // adjust if needed
+import { API_BASE } from "../../config/api";
 
 const fmtMinutes = (mins) => {
   const h = Math.floor((mins || 0) / 60);
@@ -1203,7 +1202,7 @@ const CourseDetail = () => {
         </div>
       </div>
 
-      <style jsx>{courseDetailStyles.animations}</style>
+      <style>{courseDetailStyles.animations}</style>
     </div>
   );
 };

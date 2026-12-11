@@ -5,8 +5,7 @@ import axios from 'axios';
 import { useUser, useClerk } from '@clerk/clerk-react';
 import Navbar from '../../components/Navbar/Navbar';
 import Footer from '../../components/Footer/Footer';
-
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com";
+import { API_BASE } from '../../config/api';
 
 const AttendanceTracker = () => {
   const navigate = useNavigate();

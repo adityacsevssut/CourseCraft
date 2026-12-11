@@ -71,7 +71,7 @@ const Banner = () => {
       )}
 
       {/* Custom Animations */}
-      <style jsx>{customStyles}</style>
+      <style>{customStyles}</style>
 
       {/* Inline Animations */}
       <style>{`

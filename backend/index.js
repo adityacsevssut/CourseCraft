@@ -11,7 +11,6 @@ const app = express();
 const port = process.env.PORT || 4000;
 
 // Middleware
-// Middleware
 app.use(
   cors({
     origin: [

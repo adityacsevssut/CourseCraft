@@ -224,7 +224,7 @@ export default function Testimonial() {
       </div>
 
       {/* Enhanced CSS Animations & responsive image-fit rules */}
-      <style jsx>{testimonialStyles.animations}</style>
+      <style>{testimonialStyles.animations}</style>
     </section>
   );
 }

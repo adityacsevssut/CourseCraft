@@ -24,8 +24,7 @@ import {
 } from "../../assets/dummyStyles";
 
 import { useUser, useAuth } from "@clerk/clerk-react";
-
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com";
+import { API_BASE } from "../../config/api";
 
 const fmtMinutes = (mins) => {
   const h = Math.floor((mins || 0) / 60);
@@ -1230,7 +1229,7 @@ const CourseDetail = () => {
         </div>
       </div>
 
-      <style jsx>{courseDetailCustomStyles}</style>
+      <style>{courseDetailCustomStyles}</style>
     </div>
   );
 };

@@ -4,9 +4,7 @@ import { useNavigate } from "react-router-dom";
 import { homeCoursesStyles } from "../../assets/dummyStyles";
 import { useUser, useAuth } from "@clerk/clerk-react";
 import { toast, ToastContainer, Slide } from "react-toastify";
-
-// Use env var or fallback
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com";
+import { API_BASE } from "../../config/api";
 
 const HomeCourses = () => {
   const navigate = useNavigate();
@@ -399,7 +397,7 @@ const HomeCourses = () => {
         theme="dark"
         transition={Slide}
       />
-      <style jsx>{homeCoursesStyles.animations}</style>
+      <style>{homeCoursesStyles.animations}</style>
     </div>
   );
 };

@@ -8,8 +8,7 @@ import {
 import { useUser, useAuth } from "@clerk/clerk-react";
 import { Toaster } from "react-hot-toast";
 import { toast, ToastContainer, Slide } from "react-toastify";
-
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com";
+import { API_BASE } from "../../config/api";
 
 const StarIcon = ({ filled = false, half = false, className = "" }) => {
   if (half)

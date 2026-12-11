@@ -7,8 +7,7 @@ import {
 } from "../../assets/dummyStyles";
 import { useUser, useAuth } from "@clerk/clerk-react";
 import toast from "react-hot-toast";
-
-const API_BASE = "https://coursecraft-backend-gjbh.onrender.com";
+import { API_BASE } from "../../config/api";
 
 const MyCourses = () => {
   const navigate = useNavigate();
@@ -474,7 +473,7 @@ const MyCourses = () => {
         </div>
       </div>
 
-      <style jsx>{myCoursesCustomStyles}</style>
+      <style>{myCoursesCustomStyles}</style>
     </div>
   );
 };
